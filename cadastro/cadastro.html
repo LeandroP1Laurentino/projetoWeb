@@ -1,23 +1,113 @@
-<link rel="stylesheet" href="style.css">
-<section id="home"></section>
+<link rel="stylesheet" href="cadastro.css">
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'> 
 
-<div class="bemvindo-container">
-  <div class="coluna-esquerda">
-    <h2>Bem-vindo</h2>
-    <p>A Barbearia <strong>Sr. Dan</strong> </p> 
-    <p> localizada no Capão Redondo </p> 
-    <p> São Paulo - SP </p>
-    <br>
-    <p class="endereco" id="fontAlt">📍 Rua João Machado de Oliveira, 55</p>
-    <p class="telefone" id="fontAlt">📞 (11) 91771-318</p>
-    <p id="fontAlt"> Seu melhor estilo é aqui.</p>
-  </div>
+<nav id="menu" class="menu">
+   <a href="../index.html">Home</a>
+   <a href="../precos/precos.html">Preços</a>
+   <a href="../agendamento/agendamento.html">Agendamento</a>
+   <a href="../cadastro/cadastro.html">Cadastro</a>
+</nav>
 
-  <div class="coluna-direita">
-    <img id="faixada" src="salao.png" alt="Barbearia Sr. Dan" class="imagem-barbearia">
-  </div>
+<div class="container">
+
+    <!-- CADASTRO -->
+
+    <div id="lado-esquerdo" class="lado-esquerdo">
+
+        <form class="formulario">
+
+            <h2 id="fontAlt">
+                Cadastre-se
+            </h2>
+
+            <input 
+                type="text"
+                name="nome"
+                id = "nome"
+                placeholder="Digite seu nome"
+                required
+            >
+           
+            
+            <input 
+            type="password" 
+            name="senha"
+            id="senha"
+            placeholder="Digite sua senha"
+            >
+
+            <input 
+                type="tel"
+                name="telefone"
+                id ="telefone"
+                placeholder="Informe seu Nº de celular"
+                required
+            >
+
+        <button id ="btnCadastro" type="submit">
+                Realizar Cadastro
+            </button>
+
+            <p>
+                Já possui conta?
+                    <a href="#" id="mostrarLogin">
+                Efetue login
+                </a>
+            <p>
+
+        </form>
+
+    </div>
+
+    <!-- LOGIN -->
+
+    <div id="lado-direito" class="lado-direito">
+
+        <form class="formulario">
+
+            <h2 id="fontAlt" class="tituloLogin">
+                Login
+            </h2>
+            <div>
+            <input 
+                type="text"
+                name="nome"
+                id="loginNome"
+                placeholder="Digite seu nome"
+                required
+            >
+             <i class="bx bxs-user"></i>
+            </div>
+            <div>
+            <input 
+                type="password"
+                name="senha"
+                id="loginSenha"
+                placeholder="Digite sua senha"
+                required
+            >
+            <i class="bx bxs-lock-alt"></i>
+            </div>
+            
+                <label>
+                <input type="checkbox"> Lembrar-me ?
+                </label>
+        
+
+            <button id="btnLogin" type="submit" >
+                Entrar
+            </button>
+            <p>
+                Não possui conta?
+                <a href="#" id="mostrarCadastro">
+                    Cadastre-se
+            </a>
+            </p>
+        </form>
+
+    </div>
+
 </div>
 
-
-
-
+<script src="../js/scripts.js"></script>
+<script src="../js/loginCadastro.js"></script>
